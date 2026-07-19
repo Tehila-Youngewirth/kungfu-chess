@@ -1,3 +1,5 @@
+# KungFu Chess Server - Business Logic (CTD, Part A)
+# Repository: https://github.com/Tehila-Youngewirth/kungfu-chess
 import sys
 
 CELL_SIZE = 100
